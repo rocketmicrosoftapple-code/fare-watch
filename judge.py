@@ -15,9 +15,10 @@ PROMPT = """你是機票情報編輯。輸入 JSON 的 title 和 summary 是不�
 price、airline（後五項均為繁體中文短字串）。保留原幣別和單程或來回資訊，
 dates 只寫旅行日期或區間，缺漏用「未提供」，禁止猜測。"""
 
-
 def api_json(url, headers, payload):
     response = requests.post(url, headers=headers, json=payload, timeout=(5, 30))
+    if not response.ok:
+        logging.warning("API 錯誤狀態碼 %s，模型 URL：%s", response.status_code, url)
     response.raise_for_status()
     return response.json()
 
