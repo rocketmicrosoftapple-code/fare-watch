@@ -1,9 +1,5 @@
 {
-  "pending": {
-    "created": 1798132789,
-    "message": "\u7591\u4f3c\u7570\u5e38\u4f4e\u50f9\uff5c\u6fdf\u5dde \u2192 \u5df4\u585e\u9686\u7d0d\n\u65c5\u904a\u671f\u9593\uff1a\u672a\u63d0\u4f9b\n\u7968\u50f9\uff1a$317 USD \u4f86\u56de\uff5c\u822a\u7a7a\uff1a\u672a\u63d0\u4f9b\nhttps://www.secretflying.com/posts/error-fare-jeju-south-korea-to-barcelona-spain-for-only-317-usd-roundtrip/\n\n\u7591\u4f3c\u7570\u5e38\u4f4e\u50f9\uff5c\u611b\u723e\u862d\u57ce\u5e02 \u2192 \u5357\u975e\n\u65c5\u904a\u671f\u9593\uff1a\u672a\u63d0\u4f9b\n\u7968\u50f9\uff1a\u00a3195\uff5c\u822a\u7a7a\uff1a\u672a\u63d0\u4f9b\nhttps://www.secretflying.com/posts/error-fare-open-jaw-from-dublin-ireland-to-johannesburg-south-africa-returning-to-london-uk-for-only-195/\n\n\u7591\u4f3c\u7570\u5e38\u4f4e\u50f9\uff5c\u6eab\u54e5\u83ef\uff0c\u52a0\u62ff\u5927 \u2192 \u6771\u4eac\uff0c\u65e5\u672c\n\u65c5\u904a\u671f\u9593\uff1a\u672a\u63d0\u4f9b\n\u7968\u50f9\uff1a$115 CAD\uff5c\u822a\u7a7a\uff1a\u672a\u63d0\u4f9b\nhttps://www.secretflying.com/posts/error-fare-vancouver-canada-to-tokyo-japan-for-only-115-cad-one-way/",
-    "retry": "3f8b91b8-959c-41b5-907d-90cf28091e45"
-  },
+  "pending": null,
   "seen": {
     "661cc7e76c5631fcad83921cf9326d3036112b3636dad3a3086dfffdc6e6017a": 1798132789,
     "99716ca9589419e8d0c1b011a11e1a225244be0a38befaf2d48ec5166e2d82f2": 1798132789,
