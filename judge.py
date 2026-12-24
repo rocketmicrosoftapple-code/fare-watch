@@ -18,10 +18,13 @@ dates 只寫旅行日期或區間，缺漏用「未提供」，禁止猜測。""
 def api_json(url, headers, payload):
     response = requests.post(url, headers=headers, json=payload, timeout=(5, 30))
     if not response.ok:
-        logging.warning("API 錯誤狀態碼 %s，模型 URL：%s", response.status_code, url)
+        try:
+            msg = response.json().get("error", {}).get("message", "")
+        except Exception:
+            msg = response.text[:200]
+        logging.warning("API 錯誤狀態碼 %s，原因：%s", response.status_code, msg)
     response.raise_for_status()
     return response.json()
-
 
 def classify(post, provider):
     data = json.dumps({"title": post.title[:500], "summary": post.summary[:3000]},
