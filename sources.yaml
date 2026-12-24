@@ -1,0 +1,42 @@
+keywords:
+  - error fare
+  - mistake fare
+  - bug fare
+  - error price
+  - pricing mistake
+  - 價格錯誤
+  - 錯價
+  - Bug票
+  - 神價格
+  - 神價
+  - 機票漏洞
+  - エラー運賃
+  - 誤運賃
+  - 価格ミス
+  - Fehlerpreis
+  - Preisfehler
+  - erreur de tarif
+  - tarifa error
+
+sources:
+  - name: FlyerTalk Mileage Run Deals
+    url: https://www.flyertalk.com/forum/external.php?type=RSS2&forumids=372
+  - name: Secret Flying
+    url: https://www.secretflying.com/feed/
+    fallback:
+      url: https://www.secretflying.com/
+      selector: h3.entry-title a[href]
+  - name: The Flight Deal
+    url: https://www.theflightdeal.com/feed/
+  - name: PTT Japan_Travel
+    url: https://www.ptt.cc/bbs/Japan_Travel/index.html
+    selector: .r-ent .title a[href]
+  - name: PTT Aviation
+    url: https://www.ptt.cc/bbs/Aviation/index.html
+    selector: .r-ent .title a[href]
+  - name: 背包客棧
+    url: https://www.backpackers.com.tw/forum/external.php?type=RSS2
+  - name: TRAICY
+    url: https://www.traicy.com/feed/
+  - name: Travel-Dealz
+    url: https://travel-dealz.de/feed/
