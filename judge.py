@@ -26,7 +26,7 @@ def classify(post, provider):
     data = json.dumps({"title": post.title[:500], "summary": post.summary[:3000]},
                       ensure_ascii=False)
     if provider == "gemini":
-        model = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+        model = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash"
         result = api_json(
             f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
             {"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
