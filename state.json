@@ -1,9 +1,5 @@
 {
-  "pending": {
-    "created": 1798360997,
-    "message": "\u7591\u4f3c\u7570\u5e38\u4f4e\u50f9\uff5c\u85a9\u65af\u5361\u901a\uff0c\u52a0\u62ff\u5927 \u2192 \u54e5\u672c\u54c8\u6839\uff0c\u4e39\u9ea5\n\u65c5\u904a\u671f\u9593\uff1a\u672a\u63d0\u4f9b\n\u7968\u50f9\uff1a$178 CAD \u4f86\u56de\uff5c\u822a\u7a7a\uff1a\u672a\u63d0\u4f9b\nhttps://www.secretflying.com/posts/error-fare-saskatoon-canada-to-copenhagen-denmark-178-cad-roundtrip/",
-    "retry": "c85905db-bc6e-45f7-b819-f23b3e4ef72a"
-  },
+  "pending": null,
   "seen": {
     "661cc7e76c5631fcad83921cf9326d3036112b3636dad3a3086dfffdc6e6017a": 1798132789,
     "7ff9398cca481f29e86bf5af73c3b73cef011043dd4f17fe3f181ae5eb4ce0a9": 1798360997,
